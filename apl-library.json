@@ -1,0 +1,20 @@
+{
+  "name": "pythonmonkey",
+  "package": "pythonmonkey",
+  "version": "1.0.0",
+  "title": "مكتبة pythonmonkey — مكتبة pythonmonkey للغة APL للغة APL",
+  "description": "مكتبة pythonmonkey للغة APL. كلمات عربية للغة APL تلف حزمة pythonmonkey.",
+  "entry": "pythonmonkey_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pythonmonkey"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pythonmonkey"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pythonmonkey"
+}
