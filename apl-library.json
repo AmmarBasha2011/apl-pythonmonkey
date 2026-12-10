@@ -3,7 +3,7 @@
  "package": "pythonmonkey",
  "version": "1.0.0",
  "title": "مكتبة pythonmonkey للغة APL",
- "description": "مكتبة pythonmonkey للغة APL. كلمات عربية للغة APL تلف حزمة pythonmonkey.",
+ "description": "تشغيل JavaScript داخل بايثون بأسماء عربية: الدوال والوحدات.",
  "entry": "pythonmonkey_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
